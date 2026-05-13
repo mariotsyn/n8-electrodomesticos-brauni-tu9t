@@ -1,0 +1,107 @@
+{
+  "business": {
+    "name": "Electrodomesticos Brauni",
+    "tagline": "Tu hogar conectado con la mejor tecnología.",
+    "description": "Somos tu tienda de confianza en Valencia para electrodomésticos y tecnología del hogar. Ofrecemos una cuidada selección de productos y un servicio de reparación experto para dar una segunda vida a tus aparatos.",
+    "phone": "+34638556046",
+    "address": "Valencia, España",
+    "email": "info@electrobrauni.es",
+    "rating": 4,
+    "reviewCount": 52,
+    "hours": [
+      "Lun-Vie: 9:00-20:00",
+      "Sáb: 10:00-14:00"
+    ]
+  },
+  "theme": {
+    "primary": "#0A4F8A",
+    "secondary": "#1E1E1E",
+    "accent": "#FF6F00",
+    "mode": "dark"
+  },
+  "hero": {
+    "headline": "La tecnología que tu hogar necesita, ahora en Valencia.",
+    "subheadline": "Descubre nuestra selección de electrodomésticos eficientes y recibe el mejor asesoramiento y servicio técnico de la mano de expertos locales.",
+    "cta1": {
+      "text": "Contacta para Asesoramiento",
+      "href": "#contact"
+    },
+    "cta2": {
+      "text": "Ver Servicios Técnicos",
+      "href": "#services"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80"
+  },
+  "services": [
+    {
+      "icon": "🛒",
+      "title": "Venta de Electrodomésticos",
+      "description": "Encuentra las últimas novedades en frigoríficos, lavadoras y más con la máxima eficiencia energética. Te asesoramos para que elijas lo mejor para tu hogar."
+    },
+    {
+      "icon": "🔧",
+      "title": "Reparación Profesional",
+      "description": "Nuestro servicio técnico especializado devuelve la vida a tus aparatos. Diagnóstico rápido y reparaciones garantizadas para todas las marcas."
+    },
+    {
+      "icon": "🚚",
+      "title": "Instalación y Puesta en Marcha",
+      "description": "Nos encargamos de todo: llevamos tu nuevo electrodoméstico a casa, lo instalamos y retiramos el antiguo para tu total comodidad."
+    },
+    {
+      "icon": "💡",
+      "title": "Asesoramiento Personalizado",
+      "description": "Nuestro equipo de expertos te guía para encontrar la solución tecnológica perfecta que se adapte a tus necesidades y presupuesto."
+    }
+  ],
+  "about": {
+    "title": "Tu Tienda de Confianza en Valencia",
+    "text": "Desde nuestros inicios, en Electrodomesticos Brauni hemos tenido una misión clara: acercar la mejor tecnología a los hogares de Valencia con un trato cercano y profesional. Somos más que una tienda; somos tus vecinos, expertos en electrodomésticos, comprometidos con ofrecerte soluciones duraderas y eficientes.\n\nA diferencia de las grandes superficies, nos tomamos el tiempo para entender tus necesidades y recomendarte el producto que mejor se adapta a ti, no el más caro. Nuestra experiencia nos permite garantizar reparaciones de calidad, alargando la vida útil de tus aparatos y promoviendo un consumo más sostenible.",
+    "imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&q=80"
+  },
+  "gallery": [
+    {
+      "url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&q=80",
+      "alt": "Nuestro equipo de expertos listos para asesorarte"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80",
+      "alt": "Espacio de trabajo moderno y profesional"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80",
+      "alt": "Nuestras instalaciones en el corazón de Valencia"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1200&q=80",
+      "alt": "Técnicos cualificados para reparaciones de garantía"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Laura García",
+      "stars": 5,
+      "text": "Servicio técnico impecable. Mi lavadora funciona como el primer día, ¡y fueron súper rápidos!"
+    },
+    {
+      "name": "Javier Martínez",
+      "stars": 5,
+      "text": "Me asesoraron genial con la compra del frigorífico. Se nota que saben de lo que hablan. Trato muy cercano."
+    },
+    {
+      "name": "Sofía López",
+      "stars": 4,
+      "text": "Buena atención y precios competitivos. La instalación fue correcta aunque tardaron un poco en darme cita."
+    }
+  ],
+  "contact": {
+    "title": "¿Listo para renovar tu hogar?",
+    "subtitle": "Contacta con nosotros o visita nuestra tienda en Valencia para un asesoramiento sin compromiso.",
+    "whatsappNumber": "+34638556046",
+    "showMap": true,
+    "mapQuery": "Electrodomesticos Brauni Valencia, España"
+  },
+  "footer": {
+    "copyright": "© 2026 Electrodomesticos Brauni"
+  }
+}
